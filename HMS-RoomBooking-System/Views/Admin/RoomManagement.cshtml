@@ -1,0 +1,200 @@
+﻿
+@{
+    ViewBag.Title = "Room Management";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+     /*main {
+         color: #ffffff;
+         background-color: #1a1d47;
+     }
+     .bar-list {
+         list-style-type: none;
+         font-size: 10px;
+
+     }
+     .side-bar {
+         height: 100vh;
+         width: 15%;
+         margin-top: 0;
+         padding-top: 0;
+     }
+    .logout-container{
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+    }*/
+
+     .btn-add {
+         float: right;
+         background-color: #155dfc;
+         padding: 5px;
+         border-radius: 10px;
+         font-size: 10px;
+         color: #ffffff;
+         border: 0;
+         margin-top: 0;
+     }
+
+     .search-box {
+         background-color: #2a2d5f;
+         width: 15rem;
+         height: 27px;
+         border-radius: 7px;
+         box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
+         margin-top: 20px;
+         color: #ffffff;
+         padding: 10px;
+     }
+
+     /* DIV BOXES */
+     .content {
+         margin-top: 10px;
+         background-color: #2a2d5f;
+         border-radius: 10px;
+         padding: 20px;
+         height: 300px;
+         width: 350px;
+         margin-left: 15px;
+         border: 1px solid #4a5565;
+     }
+
+     .container-content {
+         display: flex;
+         justify-content: flex-start;
+     }
+
+     .table-head {
+         margin: 10px 0 40px 0;
+     }
+
+     .div-table {
+         width: 100%;
+         height: 200px;
+     }
+
+     .btn-view, .btn-edit, .btn-delete {
+         border: 0;
+         border-radius: 10px;
+         margin: 3px;
+     }
+
+     .btn-view, .btn-edit {
+         width: 38%;
+     }
+
+     .btn-delete {
+         width: 10%;
+         border-radius: 6px;
+         border: 1px solid #e53935;
+     }
+
+     .content-right {
+         text-align: right;
+     }
+
+     .content-btn {
+         margin-top: 33px;
+     }
+
+     .fa-trash {
+         color: red;
+     }
+
+     .fa-solid {
+         font-size: 10px;
+     }
+
+     .amenity-item {
+         font-size: 9px;
+         border: 1px solid white;
+         border-radius: 3px;
+     }
+
+     .status {
+         color: forestgreen;
+     }
+</style>
+
+<main>
+    <header><strong>Room Management</strong></header>
+    <div class="div-con">
+        <input type="submit" class="btn-add" id="btn-addnewroom" value="+  Add New Room" />
+        <input type="search" class="search-box" placeholder="Search rooms.." />
+
+        <div class="container-content">
+            <div class="content">
+                <table class="div-table">
+                    <tr class="table-head">
+                        <th>Suite 1</th>
+                        <th class="content-right status">available</th>
+                    </tr>
+                    <tr>
+                        <td>type:</td>
+                        <td class="content-right">Deluxe</td>
+                    </tr>
+                    <tr>
+                        <td>Capacity:</td>
+                        <td class="content-right">2 Guests</td>
+                    </tr>
+                    <tr>
+                        <td>Price:</td>
+                        <td class="content-right">1,500/night</td>
+                    </tr>
+                    <tr>
+                        <td>Amenities:</td>
+                        <td class="content-right">
+                            <span class="amenity-item">WiFi</span>
+                            <span class="amenity-item">TV</span>
+                            <span class="amenity-item">Mini Bar</span>
+                        </td>
+                    </tr>
+                </table>
+                <div class="content-btn">
+                    <button type="submit" class="btn-view" value="View"><i class="fa-solid fa-eye">  View</i></button>
+                    <button type="submit" class="btn-edit" value="Edit"><i class="fa-solid fa-edit">  Edit</i></button>
+                    <button type="submit" class="btn-delete"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+    <!-- SIDE BAR LANG TO HA   -->
+    @*<div class="side-bar" style="background-color: #2a2d5f; ">
+        <input type="submit" value="=" class="btn" style="color: white;" />
+        <hr />
+
+        <div class="div-profile" style="display: flex; justify-content: center;">
+            <img src="imgae.jpg alt" alt="Sample" />
+            <h5>Name</h5>
+        </div>
+
+        <hr />
+        <nav>
+            <ul class="bar-list">
+                <li>Dashboard</li>
+                <li>Room Management</li>
+                <li>Customer Management</li>
+                <li>Room Bookings</li>
+                <li>Settings</li>
+            </ul>
+
+            <div class="logout-container">
+
+                <ul class="logout bar-list">
+                    <li>Log Out</li>
+                </ul>
+            </div>
+        </nav>*@
+
+
+    <!--</div>-->
+
+</main>
